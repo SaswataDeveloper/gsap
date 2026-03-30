@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif';
+}
+
+body{
+    
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+#home{
+    background-color: black;
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+
+.front{
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(202, 156, 105);
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* max-width: 1430px; */
+    width: 100%;
+    padding: 15px;
+    color: aliceblue;
+    position: fixed;
+    top: 10px;
+    z-index: 1;
+
+}
+ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0 10px;
+}
+
+ul li{
+    list-style-type: none;
+}
+
+ul li a{
+    text-decoration: none;
+    color: azure;
+    font-size: 20px;
+    letter-spacing: 1px;
+    font-weight: 500;
+}
+
+.front h1{
+    font-size: 20vw;
+    color:rgba(224, 231, 239, 0.791);
+    font-family: monospace;
+
+}
+
+#coffee{
+    width: 16%;
+    position: absolute;
+    filter: drop-shadow(2px 2px 10px black);
+}
+
+#about{
+  display: flex;
+  background-color: rgb(202, 156, 105);
+  z-index: 1;
+  align-items: center;
+  gap: 0 15px;
+  padding: 0 25px;
+  height: 100vh;
+}
+
+.card{
+    background-color: rgb(204, 201, 201);
+    width: 1500px;
+    height: 600px;
+    border-radius: 25px;
+    box-shadow: 6px 4px 38px -12px rgba(0,0,0,0.75);
+    -webkit-box-shadow: 6px 4px 38px -12px rgba(0,0,0,0.75);
+    -moz-box-shadow: 6px 4px 38px -12px rgba(0,0,0,0.75);
+
+}
+
+.para{
+    color: aliceblue;
+    font-size: 18px;
+}
+
+.boox{
+    width: 100%;
+    height: 50vh;
+    background-color: aliceblue;
+}
+
+#menu{
+  display: flex;
+  background-color: rgb(202, 156, 105);
+  z-index: 1;
+  align-items: center;
+  gap: 0 15px;
+  padding: 0 25px;
+  height: 100vh;
+}
+
+
+img#can1 {
+    width: 330px;
+    display: block;
+    margin: 0 auto;
+}
+
+img#can3 {
+    width: 580px;
+    display: block;
+    margin: 0 auto;
+    padding-top: 10px;
+}
